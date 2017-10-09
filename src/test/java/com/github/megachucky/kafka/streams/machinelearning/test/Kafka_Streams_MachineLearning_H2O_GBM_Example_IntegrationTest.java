@@ -110,6 +110,8 @@ public class Kafka_Streams_MachineLearning_H2O_GBM_Example_IntegrationTest {
 
 		// Stream Processor (in this case 'foreach' to add custom logic, i.e.
 		// apply the analytic model)
+		
+		
 		airlineInputLines.foreach((key, value) -> {
 
 				// Year,Month,DayofMonth,DayOfWeek,DepTime,CRSDepTime,ArrTime,CRSArrTime,UniqueCarrier,FlightNum,TailNum,ActualElapsedTime,CRSElapsedTime,AirTime,ArrDelay,DepDelay,Origin,Dest,Distance,TaxiIn,TaxiOut,Cancelled,CancellationCode,Diverted,CarrierDelay,WeatherDelay,NASDelay,SecurityDelay,LateAircraftDelay,IsArrDelayed,IsDepDelayed
